@@ -1,0 +1,107 @@
+{
+  "app": {
+    "title": "Check & Trade Management",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Operation completed successfully"
+  },
+  "menu": {
+    "dashboard": "Dashboard",
+    "checks": "Check List",
+    "checkSearch": "Check Search",
+    "trades": "Trade Transactions",
+    "ocrUpload": "OCR Upload"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "upcomingChecks": "Upcoming Checks",
+    "recentTrades": "Recent Transactions",
+    "summary": "Summary",
+    "totalChecks": "Total Checks",
+    "totalAmount": "Total Amount",
+    "dueThisMonth": "Due This Month"
+  },
+  "checks": {
+    "title": "Check List",
+    "add": "Add Check",
+    "search": "Search Checks",
+    "filter": "Filter",
+    "checkNumber": "Check Number",
+    "amount": "Amount",
+    "dueDate": "Due Date",
+    "bankName": "Bank Name",
+    "drawingParty": "Drawing Party",
+    "payee": "Payee",
+    "status": "Status",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirmDelete": "Are you sure you want to delete this check?",
+    "noChecks": "No checks found",
+    "statuses": {
+      "pending": "Pending",
+      "collected": "Collected",
+      "paid": "Paid",
+      "bounced": "Bounced"
+    }
+  },
+  "checkSearch": {
+    "title": "Search Checks",
+    "searchPlaceholder": "Enter check number, bank name, etc.",
+    "search": "Search",
+    "searchResults": "Search Results",
+    "noResults": "No checks found matching your search"
+  },
+  "trades": {
+    "title": "Trade Transactions",
+    "add": "New Transaction",
+    "tradeNumber": "Transaction ID",
+    "customer": "Customer",
+    "date": "Date",
+    "totalAmount": "Total Amount",
+    "paymentMethod": "Payment Method",
+    "status": "Status",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirmDelete": "Are you sure you want to delete this transaction?",
+    "noTrades": "No transactions found",
+    "paymentMethods": {
+      "check": "Check",
+      "wire": "Wire Transfer",
+      "cash": "Cash"
+    },
+    "statuses": {
+      "pending": "Pending",
+      "completed": "Completed",
+      "canceled": "Canceled"
+    }
+  },
+  "ocr": {
+    "title": "OCR Document Processing",
+    "dropZone": "Drag & drop your PDF or image file here, or click to select a file",
+    "processing": "Processing document...",
+    "uploadSuccess": "Document uploaded successfully",
+    "parseResults": "Parsing Results",
+    "originalText": "Original Text",
+    "parsedData": "Parsed Data",
+    "confirmData": "Is this information correct?",
+    "yes": "Yes, Save Data",
+    "no": "No, Edit First",
+    "saveAs": "Save as",
+    "saveAsCheck": "Check",
+    "saveAsTrade": "Transaction"
+  },
+  "form": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "required": "Required",
+    "invalidNumber": "Must be a valid number",
+    "invalidDate": "Must be a valid date"
+  },
+  "language": {
+    "select": "Select Language",
+    "en": "English",
+    "tr": "Turkish"
+  }
+}

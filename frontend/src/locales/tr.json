@@ -1,0 +1,107 @@
+{
+  "app": {
+    "title": "Çek & Ticaret Yönetimi",
+    "loading": "Yükleniyor...",
+    "error": "Bir hata oluştu",
+    "success": "İşlem başarıyla tamamlandı"
+  },
+  "menu": {
+    "dashboard": "Gösterge Paneli",
+    "checks": "Çek Listesi",
+    "checkSearch": "Çek Arama",
+    "trades": "Ticari İşlemler",
+    "ocrUpload": "OCR Yükleme"
+  },
+  "dashboard": {
+    "title": "Gösterge Paneli",
+    "upcomingChecks": "Yaklaşan Çekler",
+    "recentTrades": "Son İşlemler",
+    "summary": "Özet",
+    "totalChecks": "Toplam Çekler",
+    "totalAmount": "Toplam Tutar",
+    "dueThisMonth": "Bu Ay Vadesi Gelen"
+  },
+  "checks": {
+    "title": "Çek Listesi",
+    "add": "Çek Ekle",
+    "search": "Çek Ara",
+    "filter": "Filtrele",
+    "checkNumber": "Çek Numarası",
+    "amount": "Tutar",
+    "dueDate": "Vade Tarihi",
+    "bankName": "Banka Adı",
+    "drawingParty": "Keşideci",
+    "payee": "Alacaklı",
+    "status": "Durum",
+    "actions": "İşlemler",
+    "edit": "Düzenle",
+    "delete": "Sil",
+    "confirmDelete": "Bu çeki silmek istediğinizden emin misiniz?",
+    "noChecks": "Çek bulunamadı",
+    "statuses": {
+      "pending": "Beklemede",
+      "collected": "Tahsil Edildi",
+      "paid": "Ödendi",
+      "bounced": "Karşılıksız"
+    }
+  },
+  "checkSearch": {
+    "title": "Çek Arama",
+    "searchPlaceholder": "Çek numarası, banka adı, vb. girin",
+    "search": "Ara",
+    "searchResults": "Arama Sonuçları",
+    "noResults": "Aramanızla eşleşen çek bulunamadı"
+  },
+  "trades": {
+    "title": "Ticari İşlemler",
+    "add": "Yeni İşlem",
+    "tradeNumber": "İşlem No",
+    "customer": "Müşteri",
+    "date": "Tarih",
+    "totalAmount": "Toplam Tutar",
+    "paymentMethod": "Ödeme Şekli",
+    "status": "Durum",
+    "actions": "İşlemler",
+    "edit": "Düzenle",
+    "delete": "Sil",
+    "confirmDelete": "Bu işlemi silmek istediğinizden emin misiniz?",
+    "noTrades": "İşlem bulunamadı",
+    "paymentMethods": {
+      "check": "Çek",
+      "wire": "Havale",
+      "cash": "Nakit"
+    },
+    "statuses": {
+      "pending": "Beklemede",
+      "completed": "Tamamlandı",
+      "canceled": "İptal Edildi"
+    }
+  },
+  "ocr": {
+    "title": "OCR Belge İşleme",
+    "dropZone": "PDF veya görüntü dosyanızı buraya sürükleyip bırakın veya seçmek için tıklayın",
+    "processing": "Belge işleniyor...",
+    "uploadSuccess": "Belge başarıyla yüklendi",
+    "parseResults": "Ayrıştırma Sonuçları",
+    "originalText": "Orijinal Metin",
+    "parsedData": "Ayrıştırılan Veriler",
+    "confirmData": "Bu bilgiler doğru mu?",
+    "yes": "Evet, Verileri Kaydet",
+    "no": "Hayır, Önce Düzenle",
+    "saveAs": "Şu şekilde kaydet",
+    "saveAsCheck": "Çek",
+    "saveAsTrade": "Ticari İşlem"
+  },
+  "form": {
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "required": "Gerekli alan",
+    "invalidNumber": "Geçerli bir sayı olmalıdır",
+    "invalidDate": "Geçerli bir tarih olmalıdır"
+  },
+  "language": {
+    "select": "Dil Seçiniz",
+    "en": "İngilizce",
+    "tr": "Türkçe"
+  }
+}
